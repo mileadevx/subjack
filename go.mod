@@ -10,7 +10,7 @@ require (
 
 require (
 	github.com/PuerkitoBio/goquery v1.8.0 // indirect
-	github.com/andybalholm/brotli v1.2.0 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/andybalholm/cascadia v1.3.1 // indirect
 	github.com/domainr/whois v0.1.0 // indirect
 	github.com/klauspost/compress v1.18.2 // indirect
